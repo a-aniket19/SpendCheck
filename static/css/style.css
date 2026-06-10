@@ -508,6 +508,85 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* ------------------------------------------------------------------ */
+/* Legal pages (Terms & Privacy)                                       */
+/* ------------------------------------------------------------------ */
+
+.terms-section {
+    padding: 5rem 2rem 6rem;
+}
+
+.terms-inner {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.terms-inner h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin-bottom: 0.5rem;
+}
+
+.terms-updated {
+    font-size: 0.85rem;
+    color: var(--ink-faint);
+    margin-bottom: 2.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.terms-inner > p:not(.terms-updated) {
+    font-size: 0.975rem;
+    color: var(--ink-soft);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.terms-inner h2 {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    color: var(--ink);
+    margin-top: 2.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.terms-inner ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.terms-inner ul li {
+    font-size: 0.975rem;
+    color: var(--ink-soft);
+    line-height: 1.7;
+    padding-left: 1.25rem;
+    position: relative;
+}
+
+.terms-inner ul li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.terms-inner a {
+    color: var(--accent);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.terms-inner a:hover { color: var(--ink); }
+
+/* ------------------------------------------------------------------ */
 /* Responsive                                                          */
 /* ------------------------------------------------------------------ */
 
